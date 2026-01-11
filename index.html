@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mons site</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+      .navbar{
+        box-shadow:  0 2px 4px rgba(0,0,0,1);
+      }
+      /* style pour la  banniere */
+      .hero-banner{
+          background-image:url(./images/background1.jpeg) ;
+          background-size: cover;
+          background-position: center;
+          height: 400px;
+          display: flex;
+          align-items: center ;
+      }
+    </style>
+</head>
+
+<body>
+  <!-- Barre de navigation -->
+   <nav class="navbar navbar-expand-lg bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-white " aria-current="page" href="#" >Acceuil</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">A propos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Produits</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Contact</a>
+        </li>
+        
+        
+       
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    
+
+   <!-- Banniere Hero-->
+      <div class="hero-banner " id ="accueil">
+        <div class="container">
+           
+
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="hero-content text-center">
+                        <h1 class="display-4 fw-bold mb-3">Bienvenue sur notre site </h1>
+                         <p class="lead mb-4">Decouvrez nos produits exceptionnels et services de qualite</p>
+                         <a href="#produits" class="btn btn-primary btn-lg">Voir nos produits</a>
+                    </div>
+                </div>
+               
+
+            </div>
+
+        </div>
+    </div>
+    <!-- section apropos -->
+     <section class="py-5">
+      <div class="container">
+
+        <h2 class="text-center mb-5">A propos de nous</h2>
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <img src="images/background1.jpeg" alt="" class="img-fluid rounded shadow" width="250px">
+          </div>
+          <div class="col-md-6">
+            <h3>Notre histoire</h3>
+            <p class="lead">
+              Nous sommes une petite entreprise passsionnee par ce que nous faisons
+            </p>
+            <p>
+              Depuis 2010, nous creons des produits de qualit pour nos clients.
+              Notre mission est de fournir les meilleures solutions a des prix abordables.
+            </p>
+              <button class="btn btn-primary mt-3">En savoir plus</button>
+          </div>
+        </div>
+      </div>
+     </section>
+
+     <!-- section produits -->
+      <section id="produits" class="py-5 bg-light">
+        <div class="container">
+          <h2 class="text-center mb-5">Nos produits </h2>
+          <div class="row">
+            <!-- produit1 -->
+             <div class="col-md-4">
+              <div class="card h-100">
+                <img src="./images/background1.jpeg" alt="produit1" class="card-img-top">
+                <div class="card-body">
+                  <h5 class="card-title">Produit 1</h5>
+                  <p>
+                    un produit de qualite superieure, parfait pour vos besoins quotidiens.
+                  </p>
+                  <p class="text-primary fw-bold"> 29000francs cfa</p>
+                  <button class="btn btn-outline-primary">
+                    Acheter maintenant
+                  </button>
+
+                </div>
+
+              </div>
+
+             </div>
+                
+             <!-- produit2 -->
+             <div class="col-md-4">
+              <div class="card h-100">
+                <img src="./images/background1.jpeg" alt="produit1" class="card-img-top">
+                <div class="card-body">
+                  <h5 class="card-title">Produit 2</h5>
+                  <p>
+                    un produit de qualite superieure, parfait pour vos besoins quotidiens.
+                  </p>
+                  <p class="text-primary fw-bold"> 29000francs cfa</p>
+                  <button class="btn btn-outline-primary">
+                    Acheter maintenant
+                  </button>
+
+                </div>
+
+              </div>
+
+             </div>
+
+               <!-- produit3 -->
+             <div class="col-md-4">
+              <div class="card h-100">
+                <img src="./images/background1.jpeg" alt="produit3" class="card-img-top">
+                <div class="card-body">
+                  <h5 class="card-title">Produit 3</h5>
+                  <p>
+                    un produit de qualite superieure, parfait pour vos besoins quotidiens.
+                  </p>
+                  <p class="text-primary fw-bold"> 29000francs cfa</p>
+                  <button class="btn btn-outline-primary">
+                    Acheter maintenant
+                  </button>
+
+                </div>
+
+              </div>
+
+             </div>
+
+          </div>
+
+ 
+
+        </div>
+      </section>
+
+
+      <!-- contact -->
+       <section>
+        <div class="container">
+          <h2 class="text-center mb-5">Contactez Nous</h2>
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+              <!-- Formulaire de contact -->
+                <form >
+                  <!-- champ nom -->
+                    <div>
+                      <label for="name" class="form-label">Votre nom</label>
+                      <input type="text" class="form-control" id="name" placeholder="Votre nom complet"/>
+                    </div>
+                </form>
+
+                <!-- champ email -->
+                <div class="mb-3">
+                  <label for="email" class="form-label">Votre email</label>
+                  <input type="email" class="form-control" id="email" placeholder="Votre email"/>
+
+                  <!-- champ message  -->
+                   <div class="mb-3">
+                    <label for="message" class="form-label">Votre message</label>
+                    <textarea class="form-control" id="message" rows="5" placeholder="Ecrivez votre message ici"></textarea>
+                   </div>
+                   <!-- Bouton envoyer -->
+                    <div>
+                      <button type="submit" class="btn btn-primary btn-lg">Envoyer</button>
+                    </div>
+
+                     <!-- Informations de contact -->
+                    <div class="mt-5 text-center">
+                        <h5>Ou contactez-nous directement</h5>
+                        <p class="mb-1">📞 01 23 45 67 89</p>
+                        <p>📧 contact@monsite.com</p>
+                    </div>
+
+            </div>
+          </div>
+        </div>
+       </section>
+
+       <!-- pied de page -->
+        <footer class="bg-dark text-white py-4">
+          <div class="container text-center">
+            <p class="mb-0">©2025 Monsite. Tous droits reserves</p>
+          </div>
+        </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+</body>
+</html> 
